@@ -31,7 +31,7 @@ window.lodhaProperties = [
     id: 5,
     name: "Farm Villa",
     location: "Uttarakhand",
-    price: 1.86,
+    price: 186,
     type: "Farm Villa",
     beds: null,
     baths: null,
