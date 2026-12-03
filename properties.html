@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Properties — Lodha</title>
+  <link rel="icon" type="image/png" href="assets/lodha-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="inner-page">
+  <header class="header inner-header">
+    <a class="brand" href="index.html" aria-label="Lodha home">
+      <img src="assets/lodha-logo.png" alt="Lodha" width="88" height="88">
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="properties.html">Properties</a>
+      <a href="story.html">Our story</a>
+    </nav>
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="menuPanel">
+      <span>Menu</span>
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="page-hero properties-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-heading reveal">
+        <p class="eyebrow">Curated residences</p>
+        <h1>Exceptional<br><em>properties</em></h1>
+      </div>
+    </section>
+
+    <section class="property-manager">
+      <div class="property-map-section">
+        <div class="property-map-heading">
+          <div>
+            <p class="section-kicker">Explore on the map</p>
+            <h2>Find a place <em>on the map</em></h2>
+          </div>
+          <p>Select a pin to view property details.</p>
+        </div>
+        <div id="propertyMap" class="property-map" role="application" aria-label="Map showing property locations"></div>
+      </div>
+      <div class="property-toolbar">
+        <label>
+          <span>Location</span>
+          <select id="locationFilter"><option value="">All locations</option></select>
+        </label>
+        <label>
+          <span>Property type</span>
+          <select id="typeFilter">
+            <option value="">All types</option>
+            <option>Apartment</option>
+            <option>Villa</option>
+            <option>Penthouse</option>
+            <option>Independent House</option>
+            <option>Residential Plotting Township</option>
+            <option>Farm Villa</option>
+          </select>
+        </label>
+        <label>
+          <span>Sort by</span>
+          <select id="sortProperties">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="location">Location A-Z</option>
+            <option value="name">Name A-Z</option>
+          </select>
+        </label>
+      </div>
+      <p class="property-count" id="propertyCount"></p>
+      <div class="property-grid" id="propertyGrid"></div>
+    </section>
+
+    <div class="property-modal" id="propertyModal" aria-hidden="true">
+      <button class="property-modal-backdrop" id="closePropertyModal" type="button" aria-label="Close property details"></button>
+      <article class="property-modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="property-modal-close" id="modalCloseIcon" type="button" aria-label="Close">×</button>
+        <div class="property-modal-image" id="modalImage">
+          <button class="gallery-arrow gallery-previous" id="galleryPrevious" type="button" aria-label="Previous property photo">‹</button>
+          <span class="gallery-counter" id="galleryCounter"></span>
+          <button class="gallery-arrow gallery-next" id="galleryNext" type="button" aria-label="Next property photo">›</button>
+        </div>
+        <div class="property-modal-content">
+          <p id="modalLocation"></p>
+          <h2 id="modalTitle"></h2>
+          <strong id="modalPrice"></strong>
+          <div class="property-modal-meta" id="modalMeta"></div>
+          <p id="modalDescription"></p>
+          <a class="modal-whatsapp" id="modalWhatsApp" href="https://wa.me/919536030323?text=Hello%20Lodha%20Estates%2C%20I%20am%20interested%20in%20a%20property." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/lodha-logo.png" alt="Lodha" width="112" height="112">
+    <p>Extraordinary living, thoughtfully created.</p>
+  </footer>
+
+  <aside class="menu-panel" id="menuPanel" aria-hidden="true">
+    <button class="menu-close" id="menuClose" type="button" aria-label="Close menu">Close</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="properties.html">Properties</a>
+      <a href="story.html">Our story</a>
+      <a href="https://wa.me/919536030323?text=Hello%20Lodha%20Estates%2C%20I%20am%20interested%20in%20a%20property." target="_blank" rel="noopener">Contact</a>
+    </nav>
+  </aside>
+  <a class="whatsapp-float" href="https://wa.me/919536030323?text=Hello%20Lodha%20Estates%2C%20I%20am%20interested%20in%20a%20property." target="_blank" rel="noopener" aria-label="Chat with Lodha Estates on WhatsApp">
+    <span>WhatsApp</span>
+  </a>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="java/script.js"></script>
+  <script src="java/property-data.js"></script>
+  <script src="java/properties.js"></script>
+</body>
+</html>
