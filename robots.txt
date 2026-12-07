@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lodhaestates.github.io/lodhaestate/sitemap.xml
