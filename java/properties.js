@@ -52,6 +52,7 @@ function renderProperties() {
         <h2>${property.name}</h2>
         <strong>${formatPrice(property.price)}</strong>
         <div class="property-card-meta">${getPropertyFacts(property).join(" · ") || "Details on request"}</div>
+        <p class="property-description">${property.description}</p>
         <button class="property-view-button" type="button" data-view="${property.id}">View details <span>↗</span></button>
       </div>
     </article>
@@ -154,17 +155,7 @@ if (mappedProperties.length && window.L) {
   );
 
   const markerBounds = L.featureGroup(markers).getBounds();
-  const allowedCityBounds = L.latLngBounds([
-    [28.5355, 77.3910], // Noida
-    [28.4595, 77.0266], // Gurgaon
-    [28.6139, 77.2090], // Delhi NCR
-    [28.9845, 77.7064], // Meerut
-    [30.7333, 76.7794], // Chandigarh
-    [29.9457, 78.1642], // Haridwar
-    [30.3165, 78.0322]  // Dehradun
-  ]).pad(0.08);
-
-  map.setMaxBounds(allowedCityBounds);
+  map.setMaxBounds(markerBounds.pad(0.75));
   map.setMinZoom(9);
   map.fitBounds(markerBounds, { padding: [24, 24], maxZoom: 14 });
 }

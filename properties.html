@@ -3,7 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Properties — Lodha</title>
+  <title>Properties in Uttarakhand | Plots &amp; Farm Villas | Lodha Estates</title>
+  <meta name="description" content="Browse residential township plots and farm villas in Uttarakhand. Review current property details and prices, then contact Lodha Estates about availability.">
+  <link rel="canonical" href="https://lodhaestates.github.io/lodhaestate/properties.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lodha Estates">
+  <meta property="og:title" content="Properties in Uttarakhand | Plots &amp; Farm Villas | Lodha Estates">
+  <meta property="og:description" content="Browse residential township plots and farm villas in Uttarakhand. Review current property details and prices, then contact Lodha Estates about availability.">
+  <meta property="og:url" content="https://lodhaestates.github.io/lodhaestate/properties.html">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Properties in Uttarakhand | Plots &amp; Farm Villas | Lodha Estates">
+  <meta name="twitter:description" content="Browse residential township plots and farm villas in Uttarakhand. Review current property details and prices, then contact Lodha Estates about availability.">
   <link rel="icon" type="image/png" href="assets/lodha-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,19 +42,20 @@
       <div class="page-hero-bg"></div>
       <div class="page-hero-overlay"></div>
       <div class="page-heading reveal">
-        <p class="eyebrow">Curated residences</p>
-        <h1>Exceptional<br><em>properties</em></h1>
+        <p class="eyebrow">Current listings · Uttarakhand</p>
+        <h1>Uttarakhand<br><em>properties</em></h1>
       </div>
     </section>
 
     <section class="property-manager">
+      <p class="property-intro">Explore the current Lodha Estates listings in Uttarakhand, including a residential plotting township and a farm villa. Compare the listed prices and property details below, then contact us to confirm availability and request further information.</p>
       <div class="property-map-section">
         <div class="property-map-heading">
           <div>
-            <p class="section-kicker">Explore on the map</p>
-            <h2>Find a place <em>on the map</em></h2>
+            <p class="section-kicker">Uttarakhand property locations</p>
+            <h2>View current listings <em>on the map</em></h2>
           </div>
-          <p>Select a pin to view property details.</p>
+          <p>Select a property pin to view its details.</p>
         </div>
         <div id="propertyMap" class="property-map" role="application" aria-label="Map showing property locations"></div>
       </div>
@@ -56,10 +68,6 @@
           <span>Property type</span>
           <select id="typeFilter">
             <option value="">All types</option>
-            <option>Apartment</option>
-            <option>Villa</option>
-            <option>Penthouse</option>
-            <option>Independent House</option>
             <option>Residential Plotting Township</option>
             <option>Farm Villa</option>
           </select>
@@ -76,7 +84,30 @@
         </label>
       </div>
       <p class="property-count" id="propertyCount"></p>
-      <div class="property-grid" id="propertyGrid"></div>
+      <div class="property-grid" id="propertyGrid">
+        <article class="property-card" data-id="4">
+          <button class="property-image property-image-button" type="button" data-view="4" aria-label="View Kutumb City property photos" style="background-image:url('assets/kutumb/WhatsApp%20Image%202026-12-03%20at%208.10.05%20AM%20(9).jpeg')"></button>
+          <div class="property-info">
+            <p>Uttarakhand · Residential Plotting Township</p>
+            <h2>Kutumb City</h2>
+            <strong>₹85 L</strong>
+            <div class="property-card-meta">Residential plots · Details on request</div>
+            <p class="property-description">Residential plotting township in Uttarakhand. Contact Lodha Estates to ask about plot details, current availability and applicable charges.</p>
+            <button class="property-view-button" type="button" data-view="4">View details <span>↗</span></button>
+          </div>
+        </article>
+        <article class="property-card" data-id="5">
+          <button class="property-image property-image-button" type="button" data-view="5" aria-label="View Farm Villa property photos" style="background-image:url('assets/farmvilla/WhatsApp%20Image%202026-12-03%20at%208.10.05%20AM%20(13).jpeg')"></button>
+          <div class="property-info">
+            <p>Uttarakhand · Farm Villa</p>
+            <h2>Farm Villa</h2>
+            <strong>₹1.86 Cr</strong>
+            <div class="property-card-meta">Farm villa · Details on request</div>
+            <p class="property-description">Farm villa listing in Uttarakhand. Contact Lodha Estates to ask about property details, current availability and applicable charges.</p>
+            <button class="property-view-button" type="button" data-view="5">View details <span>↗</span></button>
+          </div>
+        </article>
+      </div>
     </section>
 
     <div class="property-modal" id="propertyModal" aria-hidden="true">
@@ -102,7 +133,7 @@
 
   <footer class="footer">
     <img src="assets/lodha-logo.png" alt="Lodha" width="112" height="112">
-    <p>Extraordinary living, thoughtfully created.</p>
+    <p>Residential plots and farm villas in Uttarakhand.</p>
   </footer>
 
   <aside class="menu-panel" id="menuPanel" aria-hidden="true">

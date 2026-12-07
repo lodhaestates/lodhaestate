@@ -25,7 +25,7 @@ window.lodhaProperties = [
       "assets/kutumb/WhatsApp%20Image%202026-12-03%20at%208.10.05%20AM%20(7).jpeg",
       "assets/kutumb/WhatsApp%20Image%202026-12-03%20at%208.10.05%20AM%20(8).jpeg"
     ],
-    description: "Residential plotting township. Map pin: 29°54'29.2\"N, 78°00'55.3\"E."
+    description: "Residential plotting township in Uttarakhand. Contact Lodha Estates to ask about plot details, current availability and applicable charges."
   },
   {
     id: 5,
@@ -44,6 +44,6 @@ window.lodhaProperties = [
       "assets/farmvilla/WhatsApp%20Image%202026-12-03%20at%208.10.05%20AM%20(14).jpeg",
       "assets/farmvilla/WhatsApp%20Image%202026-12-03%20at%208.02.27%20AM.jpeg"
     ],
-    description: "Farm villa. Map pin: 29°55'52.3\"N, 77°56'51.5\"E."
+    description: "Farm villa listing in Uttarakhand. Contact Lodha Estates to ask about property details, current availability and applicable charges."
   }
 ];

@@ -511,6 +511,15 @@ body {
   font-size: 10px;
 }
 
+.property-info .property-description {
+  margin: 14px 0 0;
+  color: #626775;
+  font-size: 12px;
+  line-height: 1.6;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
 .property-info h2 {
   margin: 0;
   font-family: "Italiana", serif;
@@ -542,6 +551,14 @@ body {
 .property-manager {
   padding: 70px 6% 100px;
   background: var(--cream);
+}
+
+.property-intro {
+  max-width: 780px;
+  margin: 0 0 48px;
+  color: #626775;
+  font-size: 15px;
+  line-height: 1.8;
 }
 
 .property-map-section {
@@ -1567,6 +1584,13 @@ body {
   font-size: 12px;
 }
 
+.listing-description {
+  margin: -8px 0 16px;
+  color: #626775;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
 .listing-meta {
   display: flex;
   gap: 12px;
@@ -1604,7 +1628,7 @@ body {
 
 .category-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   border-top: 1px solid #cfcac0;
   border-left: 1px solid #cfcac0;
 }
@@ -1646,6 +1670,17 @@ body {
   margin: 0;
   opacity: .65;
   font-size: 11px;
+}
+
+.locations-copy {
+  max-width: 760px;
+  color: #626775;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.locations-copy p {
+  margin: 0 0 24px;
 }
 
 .location-grid {

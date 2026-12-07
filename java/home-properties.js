@@ -20,13 +20,14 @@ featuredProperties.innerHTML = window.lodhaProperties.map((property) => {
     <article class="listing-card reveal-card">
       <div class="listing-image" role="img" aria-label="${property.name}"
         style="background-image:url('${property.image}')">
-        <span class="listing-tag">Featured</span>
+        <span class="listing-tag">${property.type}</span>
         <button class="favorite" type="button" aria-label="Add ${property.name} to favorites">♡</button>
       </div>
       <div class="listing-content">
         <p class="listing-price">${formatFeaturedPrice(property.price)}</p>
         <h3>${property.name}</h3>
         <p class="listing-location">${property.location}</p>
+        <p class="listing-description">${property.description}</p>
         <div class="listing-meta">${facts.length ? facts.map((fact) => `<span>${fact}</span>`).join("") : "<span>Details on request</span>"}</div>
         <div class="listing-footer"><span>${property.type}</span><a href="properties.html">View details →</a></div>
       </div>
